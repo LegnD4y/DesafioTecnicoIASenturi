@@ -1,0 +1,23 @@
+Para garantir que a Senturi tenha um dashboard totalmente auditável,
+a estratégia é usar o RAG para transformar a IA em uma analista que só trabalha
+com "prova na mão". O fluxo funciona assim:
+
+Primeiro, todos os relatos e documentos brutos são organizados em um
+banco de dados especial, mas com um detalhe crucial:
+cada frase ou parágrafo é carimbado com um código de origem que indica
+exatamente de onde aquela informação veio.
+Quando o sistema identifica um risco de ESG, ele não tenta "adivinhar"
+o que está acontecendo; ele faz uma busca rápida nesse banco e puxa apenas
+os trechos reais que mencionam aquele problema.
+
+Nesse momento, a IA recebe esses trechos com uma instrução bem clara:
+ela só pode descrever o risco com base naquele material específico,
+funcionando como um filtro de segurança que impede qualquer tipo de
+invenção ou "alucinação". Se a informação não estiver nos relatos,
+ela não entra no dashboard.
+
+O resultado final para o usuário é um insight totalmente rastreável.
+Ao clicar em um risco no dashboard, o sistema abre o texto original
+que fundamentou aquela análise. Isso cria uma linha direta entre o gráfico
+e o documento bruto, permitindo que qualquer auditor verifique a veracidade
+do diagnóstico na hora, garantindo a segurança jurídica que a Senturi precisa.
